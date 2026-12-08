@@ -90,14 +90,6 @@ CGPA: 8.20/10
 
 ---
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tanusharma1928-stack&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/tanusharma1928-stack&layout=compact&theme=tokyonight)
-
----
-
 ### 🤝 Connect With Me
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/tanu-sharma-2b362b3a1/)
